@@ -1,0 +1,185 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to right, #f1f1f1, #e5e5e5);
+}
+
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 420px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 18px;
+    padding: 35px 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.login-logo {
+    width: 65px;
+    height: 65px;
+    margin-bottom: 10px;
+}
+
+.login-header h2 {
+    margin: 0;
+    font-size: 28px;
+    color: #111;
+}
+
+.login-header p {
+    margin-top: 8px;
+    color: #666;
+    font-size: 15px;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.login-form label {
+    margin-bottom: 6px;
+    margin-top: 14px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #222;
+}
+
+.login-form input {
+    padding: 12px 14px;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    background: #f0f0f0;
+    font-size: 15px;
+    transition: 0.2s ease;
+}
+
+.login-form input:focus {
+    background: #e8e8e8;
+    box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.08);
+}
+
+.login-btn {
+    margin-top: 24px;
+    padding: 13px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.login-btn:hover {
+    background: #222;
+    transform: translateY(-1px);
+}
+
+.signup-text {
+    margin-top: 18px;
+    text-align: center;
+    font-size: 14px;
+    color: #555;
+}
+
+.signup-text span {
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.signup-text span:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .login-card {
+        padding: 28px 20px;
+    }
+
+    .login-header h2 {
+        font-size: 24px;
+    }
+
+    .login-form input {
+        font-size: 14px;
+    }
+
+    .login-btn {
+        font-size: 15px;
+    }
+}
+
+/* ===============================
+   REGISTER PAGE ENHANCEMENTS
+=============================== */
+
+/* Slight variation for register header */
+.register-card {
+    background: linear-gradient(135deg, #ffffff, #f8f8f8);
+}
+
+.login-header p {
+    font-size: 14px;
+    color: #777;
+}
+
+/* Register button style tweak */
+.login-btn {
+    letter-spacing: 0.5px;
+}
+
+/* Input spacing improvement */
+.login-form input {
+    margin-bottom: 6px;
+}
+
+/* Add subtle border for better look */
+.login-card {
+    border: 1px solid #eee;
+}
+
+/* Smooth hover for card */
+.login-card:hover {
+    transform: translateY(-2px);
+    transition: 0.2s ease;
+}
+
+/* Register specific text */
+.signup-text {
+    margin-top: 20px;
+}
+
+/* Highlight clickable text */
+.signup-text span {
+    transition: 0.2s;
+}
+
+.signup-text span:hover {
+    color: #333;
+}
+
+
+
+/* Mobile improvement */
+@media (max-width: 480px) {
+    .login-header p {
+        font-size: 13px;
+    }
+}

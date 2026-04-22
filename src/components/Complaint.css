@@ -1,0 +1,514 @@
+body {
+    background: hsl(0, 6%, 90%);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.header {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 12px 40px;
+    background-color: white;
+    box-sizing: border-box;
+}
+
+.dashboards button {
+    font-size: 16px;
+    /* or 16px, your choice */
+    font-weight: 600;
+}
+
+/* For responsive header on smaller screens
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+*/
+
+.topic {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.material-symbols-outlined {
+    font-size: 30px;
+    color: black;
+    background: hsl(0, 6%, 90%);
+    border-radius: 10px;
+    padding: 10px;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+.amc-logo img {
+    width: 50px;
+    height: 50px;
+    /* margin-right: 2px; */
+    margin-top: -5px;
+}
+
+
+.dashboards {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.dashboards button {
+    padding: 12px 18px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: hsl(0, 6%, 90%);
+    font-size: 15px;
+    white-space: nowrap;
+    min-width: 150px;
+}
+
+.dashboards button.active {
+    background-color: black;
+    color: white;
+}
+
+.details {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 160px;
+    margin-bottom: 30px;
+}
+
+.info {
+    width: 60%;
+}
+
+.info-title {
+    font-size: 5.2rem;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.info-p {
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+    font-weight: 100;
+}
+
+.card-contains {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    margin-top: 15px;
+}
+
+.card {
+    padding: 20px 25px;
+    margin: 15px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    background: hsla(0, 0%, 100%, 0.733);
+}
+
+.card h4 {
+    margin-top: 10px;
+    margin-bottom: 8px;
+    font-size: 1.2rem;
+    letter-spacing: 0.8px;
+}
+
+.card p {
+    line-height: 1.2;
+    letter-spacing: 0.8px;
+    font-size: 1.2rem;
+}
+
+.info-foot p span {
+    font-weight: bold;
+    font-size: 1.3rem;
+    color: hsl(0, 0%, 20%);
+}
+
+.info-foot p {
+    line-height: 1.2;
+    letter-spacing: 0.5px;
+    font-size: 1.4rem;
+    color: hsl(0, 0%, 20%);
+}
+
+
+/* .card .material-symbols-outlined {
+    display: inline-flex;
+    align-items: center;
+    width: 50px;
+    background: hsl(0, 6%, 90%);
+
+} */
+
+.image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image img {
+    width: 100%;
+    max-width: 520px;
+    height: auto;
+    border-radius: 15px;
+    object-fit: cover;
+    margin-right: -10px;
+    /* remove negative margin */
+}
+
+.complaint-card {
+    /* text-align: center; */
+    max-width: 700px;
+    background: hsla(0, 0%, 100%, 0.7);
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 4px hsla(0, 0%, 0%, 0.1);
+    font-family: Arial, sans-serif;
+}
+
+.complaint-h4 {
+    margin-bottom: 12px;
+    font-size: 2.2rem;
+    font-weight: 540;
+    letter-spacing: 0.5px;
+}
+
+.complaint-p {
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    color: hsl(0, 0%, 33%);
+    letter-spacing: 0.8px;
+}
+
+.student-info,
+.complaint-details {
+    margin-bottom: 20px;
+}
+
+.student-info h4,
+.complaint-details h4 {
+    margin-bottom: 20px;
+    font-size: 25px;
+    font-weight: 600;
+    color: hsl(0, 0%, 30%);
+}
+
+.complaint-details h4 {
+    margin-top: 32px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    color: hsl(0, 0%, 13%);
+}
+
+label {
+    font-family: sans-serif;
+    display: block;
+    margin-bottom: 5px;
+    font-size: 1.2rem;
+    font-weight: 550;
+    color: hsl(0, 0%, 13%);
+}
+
+input,
+select,
+textarea {
+    font-family: sans-serif;
+    width: 100%;
+    background: hsl(0, 6%, 92%);
+    padding: 10px 12px;
+    border: 0 solid hsl(0, 0%, 80%);
+    border-radius: 6px;
+    font-size: 18px;
+    outline: none;
+    transition: border 0.2s;
+}
+
+.form-row-full {
+    display: block;
+    margin-bottom: 25px;
+}
+
+option {
+    font-family: sans-serif;
+    cursor: pointer;
+}
+
+.submit {
+    text-align: center;
+}
+
+.btn {
+    padding: 10px 15px;
+    border-radius: 5px;
+    color: white;
+    background-color: black;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.btn:hover {
+    cursor: pointer;
+    color: black;
+    background-color: white;
+    border: 3px solid black;
+}
+
+/* ===========================================================
+   RESPONSIVE DESIGN
+=========================================================== */
+
+/* Large tablets / small laptops */
+@media (max-width: 1200px) {
+    .header {
+        padding: 12px 60px;
+    }
+
+    .details {
+        padding: 40px 60px;
+        gap: 35px;
+    }
+
+    .info-title {
+        font-size: 4rem;
+        line-height: 1.05;
+    }
+
+    .info-p {
+        font-size: 1.4rem;
+    }
+
+    .image img {
+        max-width: 420px;
+    }
+
+    .card-contains {
+        flex-wrap: wrap;
+    }
+
+    .card {
+        flex: 1 1 180px;
+        max-width: 220px;
+        margin: 10px;
+    }
+}
+
+/* Tablets */
+@media (max-width: 992px) {
+    .header {
+        padding: 12px 30px;
+    }
+
+    .details {
+        padding: 35px 30px;
+        gap: 25px;
+    }
+
+    .info {
+        width: 100%;
+    }
+
+    .info-title {
+        font-size: 3.2rem;
+        line-height: 1.1;
+    }
+
+    .info-p {
+        font-size: 1.2rem;
+    }
+
+    .card-contains {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .card {
+        flex: 1 1 200px;
+        max-width: 220px;
+        margin: 10px;
+    }
+
+    .image img {
+        max-width: 340px;
+        width: 100%;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding: 15px 18px;
+        text-align: center;
+    }
+
+    .topic {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .dashboards {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .dashboards button {
+        width: 100%;
+        max-width: 260px;
+        font-size: 14px;
+        padding: 10px 14px;
+    }
+
+    .details {
+        flex-direction: column;
+        padding: 30px 18px;
+        text-align: center;
+    }
+
+    .info {
+        width: 100%;
+    }
+
+    .info-title {
+        font-size: 2.7rem;
+        line-height: 1.1;
+    }
+
+    .info-p {
+        font-size: 1.05rem;
+        line-height: 1.4;
+    }
+
+    .card-contains {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 320px;
+        margin: 0;
+    }
+
+    .card h4 {
+        font-size: 1.1rem;
+    }
+
+    .card p {
+        font-size: 1rem;
+    }
+
+    .image {
+        margin-top: 20px;
+    }
+
+    .image img {
+        width: 100%;
+        max-width: 320px;
+        margin-right: 0;
+    }
+
+    .info-foot p {
+        font-size: 1.1rem;
+    }
+
+    .info-foot p span {
+        font-size: 1.1rem;
+    }
+}
+
+/* Small mobiles */
+@media (max-width: 480px) {
+    .header {
+        padding: 12px 12px;
+    }
+
+    .amc-logo img {
+        width: 42px;
+        height: 42px;
+    }
+
+    .ccs h2 {
+        font-size: 1.3rem;
+    }
+
+    .extra p {
+        font-size: 0.95rem;
+    }
+
+    .dashboards button {
+        width: 100%;
+    }
+
+    .info-title {
+        font-size: 2.2rem;
+    }
+
+    .info-p {
+        font-size: 1rem;
+    }
+
+    .complaint-card {
+        width: 92%;
+        padding: 18px;
+    }
+
+    .complaint-h4 {
+        font-size: 1.8rem;
+    }
+
+    .complaint-p {
+        font-size: 1.1rem;
+    }
+
+    .student-info h4,
+    .complaint-details h4 {
+        font-size: 20px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    label {
+        font-size: 1rem;
+    }
+
+    input,
+    select,
+    textarea {
+        font-size: 16px;
+    }
+
+    .btn {
+        width: 100%;
+        font-size: 1rem;
+        padding: 12px;
+    }
+}
