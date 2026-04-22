@@ -21,15 +21,6 @@ body {
     font-weight: 600;
 }
 
-/* For responsive header on smaller screens
-@media (max-width: 768px) {
-    .header {
-        flex-direction: column;
-        gap: 15px;
-    }
-}
-*/
-
 .topic {
     display: flex;
     gap: 10px;
@@ -146,15 +137,6 @@ body {
     color: hsl(0, 0%, 20%);
 }
 
-
-/* .card .material-symbols-outlined {
-    display: inline-flex;
-    align-items: center;
-    width: 50px;
-    background: hsl(0, 6%, 90%);
-
-} */
-
 .image {
     flex: 1;
     display: flex;
@@ -173,7 +155,6 @@ body {
 }
 
 .complaint-card {
-    /* text-align: center; */
     max-width: 700px;
     background: hsla(0, 0%, 100%, 0.7);
     margin: 30px auto;
@@ -274,11 +255,8 @@ option {
     border: 3px solid black;
 }
 
-/* ===========================================================
-   RESPONSIVE DESIGN
-=========================================================== */
 
-/* Large tablets / small laptops */
+
 @media (max-width: 1200px) {
     .header {
         padding: 12px 60px;
@@ -313,7 +291,6 @@ option {
     }
 }
 
-/* Tablets */
 @media (max-width: 992px) {
     .header {
         padding: 12px 30px;
@@ -354,7 +331,6 @@ option {
     }
 }
 
-/* Mobile */
 @media (max-width: 768px) {
     .header {
         flex-direction: column;
@@ -443,7 +419,6 @@ option {
     }
 }
 
-/* Small mobiles */
 @media (max-width: 480px) {
     .header {
         padding: 12px 12px;

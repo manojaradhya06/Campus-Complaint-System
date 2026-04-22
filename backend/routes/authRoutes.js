@@ -8,7 +8,7 @@ const router = express.Router();
 const SECRET = process.env.JWT_SECRET;
 console.log("JWT SECRET:", SECRET);
 
-/* REGISTER */
+
 router.post("/register", async (req, res) => {
     try {
         const { name, email, password } = req.body;
@@ -30,7 +30,7 @@ router.post("/register", async (req, res) => {
     }
 });
 
-/* LOGIN */
+
 router.post("/login", async (req, res) => {
     try {
         const { email, password } = req.body;

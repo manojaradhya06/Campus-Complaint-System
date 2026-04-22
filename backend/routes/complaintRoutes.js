@@ -4,7 +4,7 @@ import auth from "../middleware/auth.js";
 
 const router = express.Router();
 
-/* CREATE complaint */
+
 router.post("/", auth, async (req, res) => {
     try {
         const complaint = new Complaint(req.body);
@@ -16,7 +16,7 @@ router.post("/", auth, async (req, res) => {
     }
 });
 
-/* GET all complaints */
+
 router.get("/", auth, async (req, res) => {
     try {
         const complaints = await Complaint.find().sort({ supports: -1, submittedAt: -1 });
@@ -27,7 +27,7 @@ router.get("/", auth, async (req, res) => {
     }
 });
 
-/* UPVOTE complaint */
+
 router.put("/:id/support", auth, async (req, res) => {
     try {
         const complaint = await Complaint.findByIdAndUpdate(
@@ -44,7 +44,7 @@ router.put("/:id/support", auth, async (req, res) => {
     }
 });
 
-/* DELETE complaint (Resolved) */
+
 router.delete("/:id", auth, async (req, res) => {
     try {
         await Complaint.findByIdAndDelete(req.params.id);

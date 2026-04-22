@@ -107,7 +107,6 @@ body {
     text-decoration: underline;
 }
 
-/* Responsive */
 @media (max-width: 480px) {
     .login-card {
         padding: 28px 20px;
@@ -126,11 +125,7 @@ body {
     }
 }
 
-/* ===============================
-   REGISTER PAGE ENHANCEMENTS
-=============================== */
 
-/* Slight variation for register header */
 .register-card {
     background: linear-gradient(135deg, #ffffff, #f8f8f8);
 }
@@ -140,33 +135,27 @@ body {
     color: #777;
 }
 
-/* Register button style tweak */
 .login-btn {
     letter-spacing: 0.5px;
 }
 
-/* Input spacing improvement */
 .login-form input {
     margin-bottom: 6px;
 }
 
-/* Add subtle border for better look */
 .login-card {
     border: 1px solid #eee;
 }
 
-/* Smooth hover for card */
 .login-card:hover {
     transform: translateY(-2px);
     transition: 0.2s ease;
 }
 
-/* Register specific text */
 .signup-text {
     margin-top: 20px;
 }
 
-/* Highlight clickable text */
 .signup-text span {
     transition: 0.2s;
 }
@@ -177,7 +166,6 @@ body {
 
 
 
-/* Mobile improvement */
 @media (max-width: 480px) {
     .login-header p {
         font-size: 13px;

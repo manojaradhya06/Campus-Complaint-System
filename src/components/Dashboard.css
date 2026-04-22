@@ -11,21 +11,15 @@ body {
 
 .dashboards button {
   font-size: 16px;
-  /* or 16px, your choice */
   font-weight: 600;
 }
 
-
-
-
-/* Subtitle */
 .sub-title {
   color: #555;
   margin-bottom: 20px;
   font-size: 15px;
 }
 
-/* Top Stats Layout */
 .stats-row {
   display: flex;
   gap: 20px;
@@ -39,9 +33,6 @@ body {
   min-height: 100vh;
 }
 
-/* ===========================
-   COMPLAINT CARD
-=========================== */
 .view-card {
   background: white;
   padding: 20px;
@@ -50,7 +41,6 @@ body {
   margin-bottom: 20px;
 }
 
-/* Title + tags row */
 .view-header {
   display: flex;
   justify-content: space-between;
@@ -62,7 +52,6 @@ body {
   gap: 8px;
 }
 
-/* Status Tags */
 .tag {
   padding: 4px 10px;
   border-radius: 20px;
@@ -100,9 +89,6 @@ body {
   color: #0f6d3c;
 }
 
-/* ===========================
-   Meta Info
-=========================== */
 .meta {
   margin-top: 6px;
   color: #666;
@@ -113,9 +99,6 @@ body {
   color: #444;
 }
 
-/* ===========================
-   Description
-=========================== */
 .desc {
   margin: 12px 0;
   color: #555;
@@ -123,9 +106,6 @@ body {
   font-size: 14px;
 }
 
-/* ===========================
-   Bottom Row (Submitted + Support)
-=========================== */
 .bottom-row {
   display: flex;
   justify-content: space-between;
@@ -174,7 +154,6 @@ body {
   background: #cce0ff;
 }
 
-/* View Details button */
 .details-btn {
   background: transparent;
   border: none;
@@ -183,14 +162,10 @@ body {
   cursor: pointer;
 }
 
-/* Hover effect */
 .details-btn:hover {
   text-decoration: underline;
 }
 
-/* ===========================
-   RESPONSIVE
-=========================== */
 @media (max-width: 768px) {
 
   .view-header {
@@ -237,7 +212,6 @@ body {
   font-weight: bold;
 }
 
-/* Status color indicators */
 .pending {
   border-left: 5px solid orange;
 }
@@ -250,7 +224,6 @@ body {
   border-left: 5px solid green;
 }
 
-/* Complaint Card */
 .complaint-card {
   background: white;
   padding: 20px;
@@ -270,7 +243,6 @@ body {
   font-size: 14px;
 }
 
-/* Buttons */
 .view-btn {
   padding: 10px 16px;
   background: black;
@@ -281,14 +253,12 @@ body {
   font-size: 14px;
 }
 
-/* Active Tab */
 .dashboards button.active {
   background: black !important;
   color: white;
   border-radius: 5px;
 }
 
-/* Normal Tab button */
 .dashboards button {
   background: #eaeaea;
   border: none;
@@ -297,11 +267,7 @@ body {
   border-radius: 5px;
 }
 
-/* ===========================================================
-   RESPONSIVE CSS
-=========================================================== */
 
-/* Tablet & Medium Screens */
 @media (max-width: 992px) {
   .dashboard-main {
     padding: 20px;
@@ -321,10 +287,9 @@ body {
   }
 }
 
-/* Mobile Screens */
+
 @media (max-width: 600px) {
 
-  /* Reduce padding */
   .dashboard-main {
     padding: 15px;
   }
@@ -333,12 +298,10 @@ body {
     gap: 12px;
   }
 
-  /* Stats become full width */
   .stat-card {
     flex: 1 1 100%;
   }
 
-  /* Complaint cards full width */
   .complaint-card {
     padding: 15px;
   }
@@ -357,7 +320,6 @@ body {
     font-size: 15px;
   }
 
-  /* Tabs Responsive */
   .dashboards {
     display: flex;
     flex-direction: row;

@@ -10,7 +10,6 @@ const Dashboard = () => {
 
     const [complaints, setComplaints] = useState([]);
 
-    // Fetch complaints from backend
     useEffect(() => {
         if (!localStorage.getItem("token")) {
             navigate("/login");
@@ -32,10 +31,8 @@ const Dashboard = () => {
     }, []);
 
     const supportComplaint = async (id) => {
-        // Get supported complaints from localStorage
         const supportedComplaints = JSON.parse(localStorage.getItem("supportedComplaints")) || [];
 
-        // Check if already supported
         if (supportedComplaints.includes(id)) {
             alert("You already supported this complaint!");
             return;
@@ -52,14 +49,12 @@ const Dashboard = () => {
             const data = await res.json();
 
             if (data.success) {
-                // Update UI using backend response
                 setComplaints((prev) =>
                     prev.map((c) =>
                         c._id === id ? data.complaint : c
                     )
                 );
 
-                // Save supported complaint ID in localStorage
                 localStorage.setItem(
                     "supportedComplaints",
                     JSON.stringify([...supportedComplaints, id])
@@ -102,7 +97,6 @@ const Dashboard = () => {
 
     return (
         <>
-            {/* HEADER */}
             <div className='header'>
                 <div className='topic'>
                     <div className='amc-logo'>
@@ -130,17 +124,14 @@ const Dashboard = () => {
                 </div>
             </div>
 
-            {/* MAIN CONTENT */}
             <div className="view-container">
 
-                {/* If no complaints in DB */}
                 {complaints.length === 0 && (
                     <p style={{ textAlign: "center", marginTop: "30px", color: "#777", fontSize: "18px" }}>
                         No complaints submitted yet.
                     </p>
                 )}
 
-                {/* MAP COMPLAINTS */}
                 {complaints.map((c) => (
                     <div className="view-card" key={c._id}>
 
@@ -154,7 +145,6 @@ const Dashboard = () => {
                             </div>
                         </div>
 
-                        {/* Category, location, anonymity */}
                         <div className="meta">
                             <p><strong>Category:</strong> {c.category}</p>
                             <p><strong>Location:</strong> Campus Area</p>
@@ -165,10 +155,8 @@ const Dashboard = () => {
                             </p>
                         </div>
 
-                        {/* Description */}
                         <p className="desc">{c.description}</p>
 
-                        {/* Bottom row */}
                         <div className="bottom-row">
                             <p className="submitted">
                                 Submitted: {new Date(c.submittedAt).toLocaleDateString()}

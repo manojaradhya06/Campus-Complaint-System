@@ -11,7 +11,6 @@ const Complaint = () => {
 
     const navigate = useNavigate();
 
-    // Form States
     const [name, setName] = useState("");
     const [studentId, setStudentId] = useState("");
     const [email, setEmail] = useState("");
@@ -26,7 +25,6 @@ const Complaint = () => {
         }
     }, []);
 
-    // Submit Handler
     const handleSubmit = async () => {
         if (!name || !studentId || !email || !category || !title || !description) {
             alert("Please fill all required fields!");
@@ -67,7 +65,6 @@ const Complaint = () => {
 
     return (
         <>
-            {/* HEADER */}
             <div className='header'>
                 <div className='topic'>
                     <div className='amc-logo'>
@@ -83,7 +80,6 @@ const Complaint = () => {
                     </div>
                 </div>
 
-                {/* TABS */}
                 <div className='dashboards'>
                     <div className='dashboard-1'>
                         <button className="active">
@@ -99,7 +95,6 @@ const Complaint = () => {
                 </div>
             </div>
 
-            {/* MAIN UI */}
             <div className='details'>
                 <div className='info'>
                     <div className='info-heading'>
@@ -144,7 +139,6 @@ const Complaint = () => {
                 </div>
             </div>
 
-            {/* COMPLAINT FORM */}
             <div className='complaint-card'>
                 <div className='complaint-head'>
                     <div className='complaint-h4'>Submit a Complaint</div>
@@ -225,7 +219,6 @@ const Complaint = () => {
                         ></textarea>
                     </div>
 
-                    {/* Anonymous Option */}
                     <div style={{ marginTop: "10px" }}>
                         <input
                             type="checkbox"
